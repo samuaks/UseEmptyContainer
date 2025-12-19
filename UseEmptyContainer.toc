@@ -1,0 +1,7 @@
+## Interface: 110002
+## Title: Use Empty Container
+## Notes: Automatically uses any empty container in your bags
+## Author: YourName
+## Version: 1.0
+
+UseEmptyContainer.lua
